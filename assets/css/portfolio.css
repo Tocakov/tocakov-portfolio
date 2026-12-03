@@ -46,6 +46,7 @@ body {
     width: 100%;
     min-width: 0;
     max-width: none;
+    margin: 0;
     overflow-x: visible;
     background: var(--portfolio-white) !important;
     color: var(--portfolio-black) !important;
@@ -1432,10 +1433,6 @@ body.dialog-is-open {
             var(--portfolio-black) 16px 19px
         );
         content: "";
-    }
-
-    #menu-toggle .material-symbols-outlined {
-        display: none;
     }
 
     #menu-toggle:focus-visible {
