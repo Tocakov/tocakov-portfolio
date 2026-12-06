@@ -22,6 +22,7 @@ const seriesNames = {
     "Novorođenče": "Newborn",
     "Portal": "Portal",
     "Portreti": "Portraits",
+    "Pakao": "Hell",
     "Sól": "Sól",
     "Rat": "War",
     "Apstrakcije": "Abstractions",

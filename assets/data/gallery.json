@@ -1295,6 +1295,372 @@
           ]
         },
         {
+          "title": "Pakao",
+          "titleEn": "Hell",
+          "cover": "assets/images/gallery/Hell/hell-01-cover.webp",
+          "coverThumbnail": "assets/images/gallery/_thumbnails/Hell/hell-01-cover.webp",
+          "statement": {
+            "sr": "Status projekta: sirov — još je u toku.\n\n„Pakao“ predstavlja melanholičnu studiju prostora, socijalne depresije i pre-cyberpunk ere u kojoj se već nalazimo.\n\nPored dokumentarnog pristupa, koji podrazumeva pronalaženje i beleženje postojećih prostora, rad karakteriše i fizička manipulacija svetlom. Korišćenjem DIY filtera od crvenog stakla, ograničavam prolazak svetlosti na crveni spektar, čime neposredno utičem na način na koji prostor biva zabeležen i interpretiran.\n\nFotografisanje se odvija uz pomoć Google HDR+ Enhanced algoritma, u režimu 32-step HDR obrade, dok se naknadna obrada svodi na jednostavne intervencije u aplikaciji Greycard.",
+            "en": "Project status: raw — still in progress.\n\n“Hell” is a melancholy study of space, social depression, and the pre-cyberpunk era we are already living in.\n\nAlongside a documentary approach that involves finding and recording existing spaces, the work is characterised by physical manipulation of light. Using a DIY red-glass filter, I limit the light passing through to the red spectrum, directly influencing how the space is recorded and interpreted.\n\nThe photographs are made using Google's HDR+ Enhanced algorithm in 32-step HDR processing mode, while post-processing is limited to simple adjustments in the Greycard app."
+          },
+          "images": [
+            {
+              "src": "assets/images/gallery/Hell/hell-02.webp",
+              "thumbnail": "assets/images/gallery/_thumbnails/Hell/hell-02.webp",
+              "alt": "Pakao — rad 02",
+              "altEn": "Hell — work 02"
+            },
+            {
+              "src": "assets/images/gallery/Hell/hell-03.webp",
+              "thumbnail": "assets/images/gallery/_thumbnails/Hell/hell-03.webp",
+              "alt": "Pakao — rad 03",
+              "altEn": "Hell — work 03"
+            },
+            {
+              "src": "assets/images/gallery/Hell/hell-04.webp",
+              "thumbnail": "assets/images/gallery/_thumbnails/Hell/hell-04.webp",
+              "alt": "Pakao — rad 04",
+              "altEn": "Hell — work 04"
+            },
+            {
+              "src": "assets/images/gallery/Hell/hell-05.webp",
+              "thumbnail": "assets/images/gallery/_thumbnails/Hell/hell-05.webp",
+              "alt": "Pakao — rad 05",
+              "altEn": "Hell — work 05"
+            },
+            {
+              "src": "assets/images/gallery/Hell/hell-06.webp",
+              "thumbnail": "assets/images/gallery/_thumbnails/Hell/hell-06.webp",
+              "alt": "Pakao — rad 06",
+              "altEn": "Hell — work 06"
+            },
+            {
+              "src": "assets/images/gallery/Hell/hell-07.webp",
+              "thumbnail": "assets/images/gallery/_thumbnails/Hell/hell-07.webp",
+              "alt": "Pakao — rad 07",
+              "altEn": "Hell — work 07"
+            },
+            {
+              "src": "assets/images/gallery/Hell/hell-08.webp",
+              "thumbnail": "assets/images/gallery/_thumbnails/Hell/hell-08.webp",
+              "alt": "Pakao — rad 08",
+              "altEn": "Hell — work 08"
+            },
+            {
+              "src": "assets/images/gallery/Hell/hell-09.webp",
+              "thumbnail": "assets/images/gallery/_thumbnails/Hell/hell-09.webp",
+              "alt": "Pakao — rad 09",
+              "altEn": "Hell — work 09"
+            },
+            {
+              "src": "assets/images/gallery/Hell/hell-10.webp",
+              "thumbnail": "assets/images/gallery/_thumbnails/Hell/hell-10.webp",
+              "alt": "Pakao — rad 10",
+              "altEn": "Hell — work 10"
+            },
+            {
+              "src": "assets/images/gallery/Hell/hell-11.webp",
+              "thumbnail": "assets/images/gallery/_thumbnails/Hell/hell-11.webp",
+              "alt": "Pakao — rad 11",
+              "altEn": "Hell — work 11"
+            },
+            {
+              "src": "assets/images/gallery/Hell/hell-12.webp",
+              "thumbnail": "assets/images/gallery/_thumbnails/Hell/hell-12.webp",
+              "alt": "Pakao — rad 12",
+              "altEn": "Hell — work 12"
+            },
+            {
+              "src": "assets/images/gallery/Hell/hell-13.webp",
+              "thumbnail": "assets/images/gallery/_thumbnails/Hell/hell-13.webp",
+              "alt": "Pakao — rad 13",
+              "altEn": "Hell — work 13"
+            },
+            {
+              "src": "assets/images/gallery/Hell/hell-14.webp",
+              "thumbnail": "assets/images/gallery/_thumbnails/Hell/hell-14.webp",
+              "alt": "Pakao — rad 14",
+              "altEn": "Hell — work 14"
+            },
+            {
+              "src": "assets/images/gallery/Hell/hell-15.webp",
+              "thumbnail": "assets/images/gallery/_thumbnails/Hell/hell-15.webp",
+              "alt": "Pakao — rad 15",
+              "altEn": "Hell — work 15"
+            },
+            {
+              "src": "assets/images/gallery/Hell/hell-16.webp",
+              "thumbnail": "assets/images/gallery/_thumbnails/Hell/hell-16.webp",
+              "alt": "Pakao — rad 16",
+              "altEn": "Hell — work 16"
+            },
+            {
+              "src": "assets/images/gallery/Hell/hell-17.webp",
+              "thumbnail": "assets/images/gallery/_thumbnails/Hell/hell-17.webp",
+              "alt": "Pakao — rad 17",
+              "altEn": "Hell — work 17"
+            },
+            {
+              "src": "assets/images/gallery/Hell/hell-18.webp",
+              "thumbnail": "assets/images/gallery/_thumbnails/Hell/hell-18.webp",
+              "alt": "Pakao — rad 18",
+              "altEn": "Hell — work 18"
+            },
+            {
+              "src": "assets/images/gallery/Hell/hell-19.webp",
+              "thumbnail": "assets/images/gallery/_thumbnails/Hell/hell-19.webp",
+              "alt": "Pakao — rad 19",
+              "altEn": "Hell — work 19"
+            },
+            {
+              "src": "assets/images/gallery/Hell/hell-20.webp",
+              "thumbnail": "assets/images/gallery/_thumbnails/Hell/hell-20.webp",
+              "alt": "Pakao — rad 20",
+              "altEn": "Hell — work 20"
+            },
+            {
+              "src": "assets/images/gallery/Hell/hell-21.webp",
+              "thumbnail": "assets/images/gallery/_thumbnails/Hell/hell-21.webp",
+              "alt": "Pakao — rad 21",
+              "altEn": "Hell — work 21"
+            },
+            {
+              "src": "assets/images/gallery/Hell/hell-22.webp",
+              "thumbnail": "assets/images/gallery/_thumbnails/Hell/hell-22.webp",
+              "alt": "Pakao — rad 22",
+              "altEn": "Hell — work 22"
+            },
+            {
+              "src": "assets/images/gallery/Hell/hell-23.webp",
+              "thumbnail": "assets/images/gallery/_thumbnails/Hell/hell-23.webp",
+              "alt": "Pakao — rad 23",
+              "altEn": "Hell — work 23"
+            },
+            {
+              "src": "assets/images/gallery/Hell/hell-24.webp",
+              "thumbnail": "assets/images/gallery/_thumbnails/Hell/hell-24.webp",
+              "alt": "Pakao — rad 24",
+              "altEn": "Hell — work 24"
+            },
+            {
+              "src": "assets/images/gallery/Hell/hell-25.webp",
+              "thumbnail": "assets/images/gallery/_thumbnails/Hell/hell-25.webp",
+              "alt": "Pakao — rad 25",
+              "altEn": "Hell — work 25"
+            },
+            {
+              "src": "assets/images/gallery/Hell/hell-26.webp",
+              "thumbnail": "assets/images/gallery/_thumbnails/Hell/hell-26.webp",
+              "alt": "Pakao — rad 26",
+              "altEn": "Hell — work 26"
+            },
+            {
+              "src": "assets/images/gallery/Hell/hell-27.webp",
+              "thumbnail": "assets/images/gallery/_thumbnails/Hell/hell-27.webp",
+              "alt": "Pakao — rad 27",
+              "altEn": "Hell — work 27"
+            },
+            {
+              "src": "assets/images/gallery/Hell/hell-28.webp",
+              "thumbnail": "assets/images/gallery/_thumbnails/Hell/hell-28.webp",
+              "alt": "Pakao — rad 28",
+              "altEn": "Hell — work 28"
+            },
+            {
+              "src": "assets/images/gallery/Hell/hell-29.webp",
+              "thumbnail": "assets/images/gallery/_thumbnails/Hell/hell-29.webp",
+              "alt": "Pakao — rad 29",
+              "altEn": "Hell — work 29"
+            },
+            {
+              "src": "assets/images/gallery/Hell/hell-30.webp",
+              "thumbnail": "assets/images/gallery/_thumbnails/Hell/hell-30.webp",
+              "alt": "Pakao — rad 30",
+              "altEn": "Hell — work 30"
+            },
+            {
+              "src": "assets/images/gallery/Hell/hell-31.webp",
+              "thumbnail": "assets/images/gallery/_thumbnails/Hell/hell-31.webp",
+              "alt": "Pakao — rad 31",
+              "altEn": "Hell — work 31"
+            },
+            {
+              "src": "assets/images/gallery/Hell/hell-32.webp",
+              "thumbnail": "assets/images/gallery/_thumbnails/Hell/hell-32.webp",
+              "alt": "Pakao — rad 32",
+              "altEn": "Hell — work 32"
+            },
+            {
+              "src": "assets/images/gallery/Hell/hell-33.webp",
+              "thumbnail": "assets/images/gallery/_thumbnails/Hell/hell-33.webp",
+              "alt": "Pakao — rad 33",
+              "altEn": "Hell — work 33"
+            },
+            {
+              "src": "assets/images/gallery/Hell/hell-34.webp",
+              "thumbnail": "assets/images/gallery/_thumbnails/Hell/hell-34.webp",
+              "alt": "Pakao — rad 34",
+              "altEn": "Hell — work 34"
+            },
+            {
+              "src": "assets/images/gallery/Hell/hell-35.webp",
+              "thumbnail": "assets/images/gallery/_thumbnails/Hell/hell-35.webp",
+              "alt": "Pakao — rad 35",
+              "altEn": "Hell — work 35"
+            },
+            {
+              "src": "assets/images/gallery/Hell/hell-36.webp",
+              "thumbnail": "assets/images/gallery/_thumbnails/Hell/hell-36.webp",
+              "alt": "Pakao — rad 36",
+              "altEn": "Hell — work 36"
+            },
+            {
+              "src": "assets/images/gallery/Hell/hell-37.webp",
+              "thumbnail": "assets/images/gallery/_thumbnails/Hell/hell-37.webp",
+              "alt": "Pakao — rad 37",
+              "altEn": "Hell — work 37"
+            },
+            {
+              "src": "assets/images/gallery/Hell/hell-38.webp",
+              "thumbnail": "assets/images/gallery/_thumbnails/Hell/hell-38.webp",
+              "alt": "Pakao — rad 38",
+              "altEn": "Hell — work 38"
+            },
+            {
+              "src": "assets/images/gallery/Hell/hell-39.webp",
+              "thumbnail": "assets/images/gallery/_thumbnails/Hell/hell-39.webp",
+              "alt": "Pakao — rad 39",
+              "altEn": "Hell — work 39"
+            },
+            {
+              "src": "assets/images/gallery/Hell/hell-40.webp",
+              "thumbnail": "assets/images/gallery/_thumbnails/Hell/hell-40.webp",
+              "alt": "Pakao — rad 40",
+              "altEn": "Hell — work 40"
+            },
+            {
+              "src": "assets/images/gallery/Hell/hell-41.webp",
+              "thumbnail": "assets/images/gallery/_thumbnails/Hell/hell-41.webp",
+              "alt": "Pakao — rad 41",
+              "altEn": "Hell — work 41"
+            },
+            {
+              "src": "assets/images/gallery/Hell/hell-42.webp",
+              "thumbnail": "assets/images/gallery/_thumbnails/Hell/hell-42.webp",
+              "alt": "Pakao — rad 42",
+              "altEn": "Hell — work 42"
+            },
+            {
+              "src": "assets/images/gallery/Hell/hell-43.webp",
+              "thumbnail": "assets/images/gallery/_thumbnails/Hell/hell-43.webp",
+              "alt": "Pakao — rad 43",
+              "altEn": "Hell — work 43"
+            },
+            {
+              "src": "assets/images/gallery/Hell/hell-44.webp",
+              "thumbnail": "assets/images/gallery/_thumbnails/Hell/hell-44.webp",
+              "alt": "Pakao — rad 44",
+              "altEn": "Hell — work 44"
+            },
+            {
+              "src": "assets/images/gallery/Hell/hell-45.webp",
+              "thumbnail": "assets/images/gallery/_thumbnails/Hell/hell-45.webp",
+              "alt": "Pakao — rad 45",
+              "altEn": "Hell — work 45"
+            },
+            {
+              "src": "assets/images/gallery/Hell/hell-46.webp",
+              "thumbnail": "assets/images/gallery/_thumbnails/Hell/hell-46.webp",
+              "alt": "Pakao — rad 46",
+              "altEn": "Hell — work 46"
+            },
+            {
+              "src": "assets/images/gallery/Hell/hell-47.webp",
+              "thumbnail": "assets/images/gallery/_thumbnails/Hell/hell-47.webp",
+              "alt": "Pakao — rad 47",
+              "altEn": "Hell — work 47"
+            },
+            {
+              "src": "assets/images/gallery/Hell/hell-48.webp",
+              "thumbnail": "assets/images/gallery/_thumbnails/Hell/hell-48.webp",
+              "alt": "Pakao — rad 48",
+              "altEn": "Hell — work 48"
+            },
+            {
+              "src": "assets/images/gallery/Hell/hell-49.webp",
+              "thumbnail": "assets/images/gallery/_thumbnails/Hell/hell-49.webp",
+              "alt": "Pakao — rad 49",
+              "altEn": "Hell — work 49"
+            },
+            {
+              "src": "assets/images/gallery/Hell/hell-50.webp",
+              "thumbnail": "assets/images/gallery/_thumbnails/Hell/hell-50.webp",
+              "alt": "Pakao — rad 50",
+              "altEn": "Hell — work 50"
+            },
+            {
+              "src": "assets/images/gallery/Hell/hell-51.webp",
+              "thumbnail": "assets/images/gallery/_thumbnails/Hell/hell-51.webp",
+              "alt": "Pakao — rad 51",
+              "altEn": "Hell — work 51"
+            },
+            {
+              "src": "assets/images/gallery/Hell/hell-52.webp",
+              "thumbnail": "assets/images/gallery/_thumbnails/Hell/hell-52.webp",
+              "alt": "Pakao — rad 52",
+              "altEn": "Hell — work 52"
+            },
+            {
+              "src": "assets/images/gallery/Hell/hell-53.webp",
+              "thumbnail": "assets/images/gallery/_thumbnails/Hell/hell-53.webp",
+              "alt": "Pakao — rad 53",
+              "altEn": "Hell — work 53"
+            },
+            {
+              "src": "assets/images/gallery/Hell/hell-54.webp",
+              "thumbnail": "assets/images/gallery/_thumbnails/Hell/hell-54.webp",
+              "alt": "Pakao — rad 54",
+              "altEn": "Hell — work 54"
+            },
+            {
+              "src": "assets/images/gallery/Hell/hell-55.webp",
+              "thumbnail": "assets/images/gallery/_thumbnails/Hell/hell-55.webp",
+              "alt": "Pakao — rad 55",
+              "altEn": "Hell — work 55"
+            },
+            {
+              "src": "assets/images/gallery/Hell/hell-56.webp",
+              "thumbnail": "assets/images/gallery/_thumbnails/Hell/hell-56.webp",
+              "alt": "Pakao — rad 56",
+              "altEn": "Hell — work 56"
+            },
+            {
+              "src": "assets/images/gallery/Hell/hell-57.webp",
+              "thumbnail": "assets/images/gallery/_thumbnails/Hell/hell-57.webp",
+              "alt": "Pakao — rad 57",
+              "altEn": "Hell — work 57"
+            },
+            {
+              "src": "assets/images/gallery/Hell/hell-58.webp",
+              "thumbnail": "assets/images/gallery/_thumbnails/Hell/hell-58.webp",
+              "alt": "Pakao — rad 58",
+              "altEn": "Hell — work 58"
+            },
+            {
+              "src": "assets/images/gallery/Hell/hell-59.webp",
+              "thumbnail": "assets/images/gallery/_thumbnails/Hell/hell-59.webp",
+              "alt": "Pakao — rad 59",
+              "altEn": "Hell — work 59"
+            },
+            {
+              "src": "assets/images/gallery/Hell/hell-60.webp",
+              "thumbnail": "assets/images/gallery/_thumbnails/Hell/hell-60.webp",
+              "alt": "Pakao — rad 60",
+              "altEn": "Hell — work 60"
+            }
+          ]
+        },
+        {
           "title": "Sól",
           "titleEn": "Sól",
           "cover": "assets/images/gallery/SOL AI/sol-ai-01.webp",
